@@ -295,9 +295,9 @@
 
                 const customers = JSON.parse(localStorage.getItem('customers') || '{}');
                 const conflicts = Object.keys(cleaned).filter(id => Object.prototype.hasOwnProperty.call(customers, id));
-                const message = 'Import ' + Object.keys(cleaned).length + ' customer(s)?\\n\\n' +
-                    'Existing customers will be kept. Matching IDs will be updated with imported names.\\n' +
-                    'New customers: ' + (Object.keys(cleaned).length - conflicts.length) + '\\n' +
+                const message = 'Import ' + Object.keys(cleaned).length + ' customer(s)?\n\n' +
+                    'Existing customers will be kept. Matching IDs will be updated with imported names.\n' +
+                    'New customers: ' + (Object.keys(cleaned).length - conflicts.length) + '\n' +
                     'Matching IDs to update: ' + conflicts.length;
                 if (!confirm(message)) return;
 
