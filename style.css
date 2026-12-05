@@ -182,3 +182,18 @@
 	
 	.hide-print {display: none !important}
 }
+
+/* Customer import/export buttons: avoid nested Materialize column gutters. */
+.customer-data-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 0;
+    padding: 0 0.75rem;
+}
+
+.customer-data-actions .btn {
+    display: block;
+    width: 100%;
+    margin: 0;
+}
