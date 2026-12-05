@@ -80,9 +80,13 @@
 						<button class="btn waves-effect waves-light blue btn-large col s12" type="button" id="saveCustomer">Save/Update Customer
 							<i class="material-icons right">save</i>
 						</button>
-						<div class="customer-data-actions col s12">
-							<button class="btn waves-effect waves-light teal col s12" type="button" id="exportCustomers">Export Customers (JSON) <i class="material-icons right">file_download</i></button>
-							<button class="btn waves-effect waves-light grey darken-1 col s12" type="button" id="importCustomers">Import Customers (JSON) <i class="material-icons right">file_upload</i></button>
+						<div class="customer-data-actions row">
+							<div class="col s6">
+								<button class="btn waves-effect waves-light btn-large teal" type="button" id="exportCustomers">Export <i class="material-icons right">file_download</i></button>
+							</div>
+							<div class="col s6">
+								<button class="btn waves-effect waves-light btn-large grey darken-1" type="button" id="importCustomers">Import <i class="material-icons right">file_upload</i></button>
+							</div>
 							<input type="file" id="customerImportFile" accept=".json,application/json" hidden>
 						</div>
 					</div>
